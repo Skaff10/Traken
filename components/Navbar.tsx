@@ -6,6 +6,7 @@ import { RxHamburgerMenu } from "react-icons/rx";
 import { TfiClose } from "react-icons/tfi";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Link from "next/link";
 
 const Navbar = () => {
   const [isMobile, setIsMobile] = useState(false);
@@ -27,10 +28,10 @@ const Navbar = () => {
           {/* Navigation Links */}
           <div className="hidden md:flex md:gap-10 ">
             <ul className="flex gap-10 text-xl">
-              <li className="cursor-pointer">Best Sellers</li>
-              <li className="cursor-pointer">Phone</li>
-              <li className="cursor-pointer">Laptop</li>
-              <li className="cursor-pointer">Accessories</li>
+              <li className="cursor-pointer"><Link href="/">Best Sellers</Link></li>
+              <li className="cursor-pointer"><Link href="/phone">Phone</Link></li>
+              <li className="cursor-pointer"><Link href="/laptop">Laptop</Link></li>
+              <li className="cursor-pointer"><Link href="/accessories">Accessories</Link></li>
             </ul>
           </div>
 

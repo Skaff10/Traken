@@ -183,7 +183,7 @@ const Page = () => {
             </div>
           </section>
           <div className="flex flex-col items-center w-full mt-4">
-            <p className="text-center text-xl mb-4 max-w-5xl ">
+            <p className="px-5 text-center text-lg md:text-xl mb-4 max-w-5xl ">
               "We create products to keep the modern nomad charged, protected,
               and organized on the go. Purposeful design and the requisite
               materials are at the core of everything we do."
