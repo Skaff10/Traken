@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Providers from "@/components/Providers";
 
 export const metadata: Metadata = {
   title: "TRAKEN",
@@ -16,9 +17,11 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full antialiased">
       <body className="">
-        <Navbar />
-        <main className="w-full ">{children}</main>
-        <Footer />
+        <Providers>
+          <Navbar />
+          <main className="w-full ">{children}</main>
+          <Footer />
+        </Providers>
       </body>
     </html>
   );
