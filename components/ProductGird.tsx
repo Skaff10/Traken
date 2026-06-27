@@ -42,6 +42,8 @@ const  ProductGrid = ({ items }: ProductGridProps) => {
   );
 }
 
+import Link from "next/link";
+
 interface ProductCardProps {
   image: string;
   name: string;
@@ -50,7 +52,7 @@ interface ProductCardProps {
 
 function ProductCard({ image, name, desc}: ProductCardProps) {
   return (
-    <div className="w-full max-w-[450px] overflow-hidden  hover:shadow-md transition-shadow duration-200">
+    <Link href="/product" className="w-full max-w-[450px] block overflow-hidden hover:shadow-md transition-shadow duration-200 cursor-pointer">
       <div className="relative w-full aspect-9/16 rounded-lg overflow-hidden">
         <Image
           src={image}
@@ -64,7 +66,7 @@ function ProductCard({ image, name, desc}: ProductCardProps) {
         <h3 className="text-base font-bold text-gray-900">{name}</h3>
         <p className="text-sm text-gray-500 mt-0.5">{desc}</p>
       </div>
-    </div>
+    </Link>
   );
 }
 

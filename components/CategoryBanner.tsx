@@ -1,17 +1,20 @@
 import Image from "next/image";
+import Link from "next/link";
+
 const categories = [
-  { name: "Best Seller", image: "/best_seller-banner.jpg" },
-  { name: "Laptop", image: "/laptop-banner.jpg" },
-  { name: "Accessories", image: "/headphone-banner.jpg" },
-  { name: "Mobile", image: "/mobile-banner.jpg" },
+  { name: "Best Seller", image: "/best_seller-banner.jpg", href: "/" },
+  { name: "Laptop", image: "/laptop-banner.jpg", href: "/laptop" },
+  { name: "Accessories", image: "/headphone-banner.jpg", href: "/accessories" },
+  { name: "Mobile", image: "/mobile-banner.jpg", href: "/phone" },
 ];
 
 const CategoryBanner = () => {
   return (
     <div className="grid grid-cols-2 gap-3 w-full px-4 md:flex md:gap-3">
       {categories.map((cat) => (
-        <div
+        <Link
           key={cat.name}
+          href={cat.href}
           className="relative flex-1 h-24 rounded-2xl overflow-hidden cursor-pointer group"
         >
           <Image
@@ -24,7 +27,7 @@ const CategoryBanner = () => {
           <span className="absolute bottom-3 left-3 text-white font-bold text-lg leading-tight drop-shadow">
             {cat.name}
           </span>
-        </div>
+        </Link>
       ))}
     </div>
   );

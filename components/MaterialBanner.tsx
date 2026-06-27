@@ -1,6 +1,8 @@
 // components/MaterialBanner.tsx
 "use client";
 
+import Link from "next/link";
+
 const MaterialBanner = () => {
   return (
     <div className=" relative w-full max-w-[1400px] rounded-2xl overflow-hidden aspect-square md:aspect-16/5">
@@ -22,9 +24,9 @@ const MaterialBanner = () => {
         <h2 className="text-light text-2xl md:text-4xl font-bold tracking-tight">
           Built For Your Adventure
         </h2>
-        <button className="bg-light text-dark text-sm font-medium px-6 py-2.5 rounded-full hover:bg-neutral-800 transition-colors">
+        <Link href="/product" className="bg-light text-dark text-sm font-medium px-6 py-2.5 rounded-full hover:bg-[#e1e1e1] hover:scale-105 active:scale-95 transition-all duration-300">
           Shop Now
-        </button>
+        </Link>
       </div>
     </div>
   );

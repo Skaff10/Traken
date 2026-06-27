@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import Carousel from "@/components/Carousel";
 
 import CategoryBanner from "@/components/CategoryBanner";
@@ -65,9 +66,9 @@ const Page = () => {
             Shop the latest laptops, smartphones, and accessories built for the
             way you work and live.
           </p>
-          <button className="mt-10 px-8 py-3.5 bg-white text-dark hover:bg-light transition-all duration-300 transform hover:scale-105 active:scale-95 text-base font-bold rounded-full shadow-md cursor-pointer">
+          <Link href="/phone" className="mt-10 px-8 py-3.5 bg-white text-dark hover:bg-light transition-all duration-300 transform hover:scale-105 active:scale-95 text-base font-bold rounded-full shadow-md cursor-pointer text-center">
             Explore Products
-          </button>
+          </Link>
         </div>
       </div>
 
@@ -113,9 +114,9 @@ const Page = () => {
               Trusted by Heroes Like YOU
             </h2>
             {/* Action Button */}
-            <button className="px-8 py-3.5 bg-white text-dark hover:bg-light transition-all duration-300 transform hover:scale-105 active:scale-95 text-base font-bold rounded-full shadow-md cursor-pointer">
+            <Link href="/product" className="px-8 py-3.5 bg-white text-dark hover:bg-light transition-all duration-300 transform hover:scale-105 active:scale-95 text-base font-bold rounded-full shadow-md cursor-pointer text-center">
               Shop Best Seller
-            </button>
+            </Link>
           </div>
         </div>
       </div>
@@ -139,9 +140,9 @@ const Page = () => {
                     <br />
                     Collection
                   </h2>
-                  <button className="bg-black text-white text-sm font-medium px-6 py-2.5 rounded-full hover:bg-neutral-800 transition-colors">
+                  <Link href="/product" className="bg-black text-white text-sm font-medium px-6 py-2.5 rounded-full hover:bg-neutral-800 transition-colors">
                     Shop Now
-                  </button>
+                  </Link>
                 </div>
 
                 {/* Image — appears first on mobile, second on desktop */}
@@ -175,9 +176,9 @@ const Page = () => {
                     <br />
                     Accessories
                   </h2>
-                  <button className="bg-black text-white text-sm font-medium px-6 py-2.5 rounded-full hover:bg-neutral-800 transition-colors">
+                  <Link href="/product" className="bg-black text-white text-sm font-medium px-6 py-2.5 rounded-full hover:bg-neutral-800 transition-colors">
                     Shop Now
-                  </button>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -210,9 +211,9 @@ const Page = () => {
                 <h2 className="text-4xl font-black text-black leading-tight mb-5">
                   Quality. Character. Tradition.
                 </h2>
-                <button className="bg-black text-white text-sm font-medium px-6 py-2.5 rounded-full hover:bg-neutral-800 transition-colors">
+                <Link href="/product" className="bg-black text-white text-sm font-medium px-6 py-2.5 rounded-full hover:bg-neutral-800 transition-colors">
                   Shop Now
-                </button>
+                </Link>
               </div>
             </div>
           </section>

@@ -16,6 +16,8 @@ interface CarouselProps {
   items: CarouselItem[];
 }
 
+import Link from "next/link";
+
 const CarouselCard = ({
   src,
   alt,
@@ -23,7 +25,7 @@ const CarouselCard = ({
   subtitle,
 }: Omit<CarouselItem, "id">) => {
   return (
-    <div className="flex flex-col max-w-7xl w-[280px] lg:w-[500px] shrink-0 select-none">
+    <Link href="/product" className="flex flex-col max-w-7xl w-[280px] lg:w-[500px] shrink-0 select-none cursor-pointer">
       {/* Image Card */}
       <div className="relative w-full aspect-square rounded-3xl flex items-center justify-center bg-white p-6 shadow-[0_2px_12px_rgba(0,0,0,0.08)] border border-[#e8e8e8]">
         <Image
@@ -42,7 +44,7 @@ const CarouselCard = ({
         </h2>
         <p className="text-[14px] text-dark/65 mt-0.5">{subtitle}</p>
       </div>
-    </div>
+    </Link>
   );
 };
 
